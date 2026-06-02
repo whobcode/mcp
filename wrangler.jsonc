@@ -3,6 +3,7 @@
   "main": "worker.ts",
   "compatibility_date": "2024-09-01",
   "d1_databases": [
+    // database_id is filled by scripts/setup.sh (npx wrangler d1 create ikali_db)
     { "binding": "DB", "database_name": "ikali_db", "database_id": "<D1_DATABASE_ID>" }
   ],
   "durable_objects": {
@@ -19,7 +20,9 @@
     ]
   },
   "vars": {
-    "CONTAINER_BASE_URL": "https://your-container-api.example.com",
-    "API_KEY": "replace-with-secret-token"
+    // Public base URL of your container/runner API. Replace with your real endpoint.
+    "CONTAINER_BASE_URL": "https://your-container-api.example.com"
+    // API_KEY removed from vars — it is a bearer secret. Set it with:
+    //   wrangler secret put API_KEY
   }
 }
