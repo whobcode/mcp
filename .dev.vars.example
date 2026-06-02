@@ -1,0 +1,3 @@
+# Copy to `.dev.vars` for local dev; set in prod with `wrangler secret put API_KEY`.
+# Bearer token clients must send as Authorization: Bearer <API_KEY> (checked in worker.ts).
+API_KEY=generate-a-long-random-token
